@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Sayfa_Giris.unity
+    guid: f47c8e2bf016815429e5f49da4344775
+  - enabled: 1
+    path: Assets/Scenes/Sayfa_Home.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/Sayfa_Design.unity
+    guid: d8ef8def9e4b47242b4ddabdcafd5ab8
+  - enabled: 1
+    path: Assets/Scenes/Sayfa_Gallery.unity
+    guid: 9ec5371306112314f8063f5a48cae57d
+  - enabled: 1
+    path: Assets/Scenes/SayfaShop.unity
+    guid: 598107da13d9af54cbad42ce3153f474
+  - enabled: 1
+    path: Assets/Scenes/SayfaPodyum.unity
+    guid: f7c6799d0244b1646a5da3ce15d55e05
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  m_UseUCBPForAssetBundles: 0

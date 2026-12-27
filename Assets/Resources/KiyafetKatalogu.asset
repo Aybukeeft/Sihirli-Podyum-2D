@@ -1,0 +1,344 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1b7f477dc23f314bb11b4af3a3c0a81, type: 3}
+  m_Name: KiyafetKatalogu
+  m_EditorClassIdentifier: Assembly-CSharp::KiyafetKatalogu
+  urunler:
+  - ad: "K\u0131sa Kollu Ti\u015F\xF6rt"
+    id: 101
+    kategori: 0
+    sprite: {fileID: 3209712535587663454, guid: df4bde3094501a447ad9deb9a54fa488, type: 3}
+    altinFiyat: 0
+    elmasFiyat: 0
+    seviyeSarti: 0
+  - ad: "V Yaka Ti\u015F\xF6rt"
+    id: 102
+    kategori: 0
+    sprite: {fileID: 704303930871655580, guid: df4bde3094501a447ad9deb9a54fa488, type: 3}
+    altinFiyat: 0
+    elmasFiyat: 0
+    seviyeSarti: 0
+  - ad: "Basic Ti\u015F\xF6rt"
+    id: 103
+    kategori: 0
+    sprite: {fileID: 21300000, guid: 7172d77eccc698e547bbcb295b04a314, type: 3}
+    altinFiyat: 400
+    elmasFiyat: 0
+    seviyeSarti: 0
+  - ad: "Kolsuz K\u0131sa \xDCst"
+    id: 104
+    kategori: 0
+    sprite: {fileID: 3709169948434491008, guid: df4bde3094501a447ad9deb9a54fa488, type: 3}
+    altinFiyat: 500
+    elmasFiyat: 0
+    seviyeSarti: 0
+  - ad: "Ask\u0131l\u0131 Atlet"
+    id: 105
+    kategori: 0
+    sprite: {fileID: -5536106753181503800, guid: df4bde3094501a447ad9deb9a54fa488, type: 3}
+    altinFiyat: 600
+    elmasFiyat: 0
+    seviyeSarti: 0
+  - ad: "Kare Yaka Ti\u015F\xF6rt"
+    id: 106
+    kategori: 0
+    sprite: {fileID: 901133382201111360, guid: df4bde3094501a447ad9deb9a54fa488, type: 3}
+    altinFiyat: 0
+    elmasFiyat: 15
+    seviyeSarti: 0
+  - ad: "Uzun Kollu \xDCst"
+    id: 107
+    kategori: 0
+    sprite: {fileID: 21300000, guid: ef971bf19099692be3eaeb26d5d7646f, type: 3}
+    altinFiyat: 300
+    elmasFiyat: 0
+    seviyeSarti: 0
+  - ad: "Ribana Kare Yaka"
+    id: 108
+    kategori: 0
+    sprite: {fileID: 21300000, guid: ebb3e9d34d0cfcfcd5e24f88ec12a4d3, type: 3}
+    altinFiyat: 400
+    elmasFiyat: 0
+    seviyeSarti: 0
+  - ad: "D\xF6k\xFCml\xFC Ask\u0131l\u0131"
+    id: 109
+    kategori: 0
+    sprite: {fileID: 8785714687506956494, guid: 9749c432f1e09734dbb3438afc0fdf67, type: 3}
+    altinFiyat: 500
+    elmasFiyat: 0
+    seviyeSarti: 0
+  - ad: "Bo\u011Fazl\u0131 Kolsuz"
+    id: 110
+    kategori: 0
+    sprite: {fileID: 21300000, guid: cbd55ff7e24b6e178aaf4fb5a032d0e5, type: 3}
+    altinFiyat: 600
+    elmasFiyat: 0
+    seviyeSarti: 0
+  - ad: "Peplum \xDCst"
+    id: 111
+    kategori: 0
+    sprite: {fileID: -3520139191263222418, guid: 9749c432f1e09734dbb3438afc0fdf67, type: 3}
+    altinFiyat: 200
+    elmasFiyat: 0
+    seviyeSarti: 0
+  - ad: "Halter Bluz"
+    id: 112
+    kategori: 0
+    sprite: {fileID: 21300000, guid: eda83ac707a07e54a89c5ff80f6f4e66, type: 3}
+    altinFiyat: 0
+    elmasFiyat: 20
+    seviyeSarti: 0
+  - ad: "B\xFCzg\xFCl\xFC Atlet"
+    id: 113
+    kategori: 0
+    sprite: {fileID: -6576903940548727128, guid: 9749c432f1e09734dbb3438afc0fdf67, type: 3}
+    altinFiyat: 400
+    elmasFiyat: 0
+    seviyeSarti: 0
+  - ad: "Fiyonklu Bluz"
+    id: 114
+    kategori: 0
+    sprite: {fileID: -2561070259830121523, guid: 9749c432f1e09734dbb3438afc0fdf67, type: 3}
+    altinFiyat: 500
+    elmasFiyat: 0
+    seviyeSarti: 0
+  - ad: "Kruvaze Bluz"
+    id: 115
+    kategori: 0
+    sprite: {fileID: 1488818976658692265, guid: 9749c432f1e09734dbb3438afc0fdf67, type: 3}
+    altinFiyat: 600
+    elmasFiyat: 0
+    seviyeSarti: 0
+  - ad: "Balon Kollu Crop"
+    id: 116
+    kategori: 0
+    sprite: {fileID: 8432542764649452708, guid: 9749c432f1e09734dbb3438afc0fdf67, type: 3}
+    altinFiyat: 200
+    elmasFiyat: 0
+    seviyeSarti: 0
+  - ad: "Kalp Yaka Balon Crop"
+    id: 117
+    kategori: 0
+    sprite: {fileID: 21300000, guid: 3a8c0d821d0e422cb523f4b34d1941ba, type: 3}
+    altinFiyat: 300
+    elmasFiyat: 0
+    seviyeSarti: 0
+  - ad: "Kelebek Kollu Kruvaze"
+    id: 118
+    kategori: 0
+    sprite: {fileID: 21300000, guid: 628bb51d6578216bdb3c0c563199769b, type: 3}
+    altinFiyat: 0
+    elmasFiyat: 10
+    seviyeSarti: 0
+  - ad: "Korse Top"
+    id: 119
+    kategori: 0
+    sprite: {fileID: 21300000, guid: d995a64b945463d22cbe6fca23894e11, type: 3}
+    altinFiyat: 500
+    elmasFiyat: 0
+    seviyeSarti: 0
+  - ad: "Blazer Ceket"
+    id: 120
+    kategori: 0
+    sprite: {fileID: 21300000, guid: b27e58ffd0cb3d50ed3af931eba3f511, type: 3}
+    altinFiyat: 600
+    elmasFiyat: 0
+    seviyeSarti: 0
+  - ad: "Biker Ceket"
+    id: 121
+    kategori: 0
+    sprite: {fileID: 21300000, guid: 65a8ad958490e52749d0005af7ae0418, type: 3}
+    altinFiyat: 200
+    elmasFiyat: 0
+    seviyeSarti: 0
+  - ad: "Korse Elbise"
+    id: 122
+    kategori: 0
+    sprite: {fileID: 21300000, guid: a4064af52270bff0f735c32dca765531, type: 3}
+    altinFiyat: 300
+    elmasFiyat: 0
+    seviyeSarti: 0
+  - ad: "Mini Etek"
+    id: 201
+    kategori: 1
+    sprite: {fileID: -6923235686963851341, guid: ab50c93214b8c014491882bc2273d6ab, type: 3}
+    altinFiyat: 0
+    elmasFiyat: 0
+    seviyeSarti: 0
+  - ad: "Kalem Etek"
+    id: 202
+    kategori: 1
+    sprite: {fileID: -3138921770803213164, guid: ab50c93214b8c014491882bc2273d6ab, type: 3}
+    altinFiyat: 0
+    elmasFiyat: 0
+    seviyeSarti: 0
+  - ad: "\u015Eort"
+    id: 203
+    kategori: 1
+    sprite: {fileID: 7150432523804548642, guid: ab50c93214b8c014491882bc2273d6ab, type: 3}
+    altinFiyat: 400
+    elmasFiyat: 0
+    seviyeSarti: 0
+  - ad: "Kot \u015Eort"
+    id: 204
+    kategori: 1
+    sprite: {fileID: 21300000, guid: 79cf7ea032fb7f27e94752d0e727c3c1, type: 3}
+    altinFiyat: 500
+    elmasFiyat: 0
+    seviyeSarti: 0
+  - ad: "Tayt"
+    id: 205
+    kategori: 1
+    sprite: {fileID: 21300000, guid: 1b4c79972d47c65e50097b2e5c454851, type: 3}
+    altinFiyat: 600
+    elmasFiyat: 0
+    seviyeSarti: 0
+  - ad: "A Kesim Midi Etek"
+    id: 206
+    kategori: 1
+    sprite: {fileID: 8037544418636738277, guid: ab50c93214b8c014491882bc2273d6ab, type: 3}
+    altinFiyat: 0
+    elmasFiyat: 15
+    seviyeSarti: 0
+  - ad: "Plise Etek"
+    id: 207
+    kategori: 1
+    sprite: {fileID: 21300000, guid: 463ffad157564206dc8fb01d20795646, type: 3}
+    altinFiyat: 300
+    elmasFiyat: 0
+    seviyeSarti: 0
+  - ad: "Kemerli \u015Eort"
+    id: 208
+    kategori: 1
+    sprite: {fileID: 21300000, guid: fed1fab0c94d7d3459b0864a5162b808, type: 3}
+    altinFiyat: 400
+    elmasFiyat: 0
+    seviyeSarti: 0
+  - ad: "Bol Pa\xE7a Pantolon"
+    id: 209
+    kategori: 1
+    sprite: {fileID: 3202399388569668425, guid: ab50c93214b8c014491882bc2273d6ab, type: 3}
+    altinFiyat: 500
+    elmasFiyat: 0
+    seviyeSarti: 0
+  - ad: "Kargo Pantolon"
+    id: 210
+    kategori: 1
+    sprite: {fileID: -2166701181150051576, guid: ab50c93214b8c014491882bc2273d6ab, type: 3}
+    altinFiyat: 600
+    elmasFiyat: 0
+    seviyeSarti: 0
+  - ad: "Katl\u0131 Etek"
+    id: 211
+    kategori: 1
+    sprite: {fileID: 21300000, guid: de34d049d24c937e08ad1130c36f577e, type: 3}
+    altinFiyat: 200
+    elmasFiyat: 0
+    seviyeSarti: 0
+  - ad: "Uzun Etek"
+    id: 212
+    kategori: 1
+    sprite: {fileID: 4738300599044551820, guid: ab50c93214b8c014491882bc2273d6ab, type: 3}
+    altinFiyat: 0
+    elmasFiyat: 20
+    seviyeSarti: 0
+  - ad: "Palazzo Pantolon"
+    id: 213
+    kategori: 1
+    sprite: {fileID: 21300000, guid: e293589fe6afbf0de1291c23ceaf9ea9, type: 3}
+    altinFiyat: 400
+    elmasFiyat: 0
+    seviyeSarti: 0
+  - ad: "Babet"
+    id: 301
+    kategori: 2
+    sprite: {fileID: 21300000, guid: 5af0ab47854daf3282259d5f6cf36ee9, type: 3}
+    altinFiyat: 0
+    elmasFiyat: 0
+    seviyeSarti: 0
+  - ad: "Sandalet"
+    id: 302
+    kategori: 2
+    sprite: {fileID: 21300000, guid: 3ac2d87e0e9b55662281394cd1ab8904, type: 3}
+    altinFiyat: 0
+    elmasFiyat: 0
+    seviyeSarti: 0
+  - ad: "Sivri Burun Babet"
+    id: 303
+    kategori: 2
+    sprite: {fileID: 21300000, guid: 10a0cdee617656ea43668365dbebd7df, type: 3}
+    altinFiyat: 400
+    elmasFiyat: 0
+    seviyeSarti: 0
+  - ad: "Kal\u0131n Tabanl\u0131 Ayakkab\u0131"
+    id: 304
+    kategori: 2
+    sprite: {fileID: 21300000, guid: de2d3434886d954dc6fee56401deb731, type: 3}
+    altinFiyat: 500
+    elmasFiyat: 0
+    seviyeSarti: 0
+  - ad: "Bot"
+    id: 305
+    kategori: 2
+    sprite: {fileID: 21300000, guid: c923641b079778f679dc37c85b93e75f, type: 3}
+    altinFiyat: 600
+    elmasFiyat: 0
+    seviyeSarti: 0
+  - ad: "Ba\u011Fc\u0131kl\u0131 Bot"
+    id: 306
+    kategori: 2
+    sprite: {fileID: 21300000, guid: 0afe833b4c7660b868eac7eb01047a5d, type: 3}
+    altinFiyat: 0
+    elmasFiyat: 15
+    seviyeSarti: 0
+  - ad: "P\xFCsk\xFCll\xFC K\xFCpe"
+    id: 401
+    kategori: 3
+    sprite: {fileID: 21300000, guid: e6740262d6ffeb2c13765425afa8b29e, type: 3}
+    altinFiyat: 0
+    elmasFiyat: 0
+    seviyeSarti: 0
+  - ad: "Gerdanl\u0131k"
+    id: 402
+    kategori: 3
+    sprite: {fileID: 21300000, guid: 1c0c836a16da91500e3d04d959ac047b, type: 3}
+    altinFiyat: 0
+    elmasFiyat: 0
+    seviyeSarti: 0
+  - ad: "Katl\u0131 Kolye"
+    id: 403
+    kategori: 3
+    sprite: {fileID: 21300000, guid: 5f2314c5c381e65456c86b017f788442, type: 3}
+    altinFiyat: 400
+    elmasFiyat: 0
+    seviyeSarti: 0
+  - ad: "Y\u0131ld\u0131z Halka K\xFCpe"
+    id: 404
+    kategori: 3
+    sprite: {fileID: 21300000, guid: 79f5b8c4af8cd1a11755d15de8658175, type: 3}
+    altinFiyat: 500
+    elmasFiyat: 0
+    seviyeSarti: 0
+  - ad: "Man\u015Fet Bileklik"
+    id: 405
+    kategori: 3
+    sprite: {fileID: 21300000, guid: cca48f012b2ad7b4f03cb2458b497609, type: 3}
+    altinFiyat: 600
+    elmasFiyat: 0
+    seviyeSarti: 0
+  - ad: "Ta\xE7"
+    id: 406
+    kategori: 3
+    sprite: {fileID: 21300000, guid: ba2a4918bbd60d17b2c403cd5759ebef, type: 3}
+    altinFiyat: 0
+    elmasFiyat: 15
+    seviyeSarti: 0

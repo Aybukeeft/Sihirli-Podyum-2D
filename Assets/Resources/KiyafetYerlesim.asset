@@ -1,0 +1,203 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eaaa5e75f55283438a97ec58854d3f5, type: 3}
+  m_Name: KiyafetYerlesim
+  m_EditorClassIdentifier: Assembly-CSharp::KiyafetYerlesimVeritabani
+  kayitlar:
+  - kiyafetAdi: "k\u0131yafet2_0"
+    kaydirX: 0.5
+    kaydirY: -3
+    olcek: 1.01
+  - kiyafetAdi: "k\u0131yafet2_1"
+    kaydirX: 0
+    kaydirY: -5
+    olcek: 1.03
+  - kiyafetAdi: Ust_Tisort
+    kaydirX: 0
+    kaydirY: 0
+    olcek: 1
+  - kiyafetAdi: "k\u0131yafet2_2"
+    kaydirX: 0
+    kaydirY: 7
+    olcek: 0.7
+  - kiyafetAdi: "k\u0131yafet2_3"
+    kaydirX: 0
+    kaydirY: -4
+    olcek: 0.94
+  - kiyafetAdi: "k\u0131yafet2_6"
+    kaydirX: 0
+    kaydirY: -6
+    olcek: 1.022
+  - kiyafetAdi: Ust_UzunKollu
+    kaydirX: 0
+    kaydirY: 0
+    olcek: 1
+  - kiyafetAdi: Ust_KareYaka
+    kaydirX: 0
+    kaydirY: 0
+    olcek: 1
+  - kiyafetAdi: "k\u0131yafet3_6"
+    kaydirX: 0
+    kaydirY: -5
+    olcek: 1
+  - kiyafetAdi: Ust_BogazliKolsuz
+    kaydirX: 0
+    kaydirY: 1
+    olcek: 1
+  - kiyafetAdi: "k\u0131yafet3_5"
+    kaydirX: 0
+    kaydirY: -6
+    olcek: 1.02
+  - kiyafetAdi: Ust_HalterBluz
+    kaydirX: 0
+    kaydirY: 0
+    olcek: 1
+  - kiyafetAdi: "k\u0131yafet3_9"
+    kaydirX: 0
+    kaydirY: 0.4
+    olcek: 0.84
+  - kiyafetAdi: "k\u0131yafet3_8"
+    kaydirX: 0
+    kaydirY: -4
+    olcek: 1.05
+  - kiyafetAdi: "k\u0131yafet3_2"
+    kaydirX: 0
+    kaydirY: -8
+    olcek: 1.1
+  - kiyafetAdi: "k\u0131yafet3_1"
+    kaydirX: -1
+    kaydirY: 12
+    olcek: 1.03
+  - kiyafetAdi: Ust_BalonCrop
+    kaydirX: 0
+    kaydirY: 1.5
+    olcek: 0.93
+  - kiyafetAdi: Ust_KruvazeBluz
+    kaydirX: 0
+    kaydirY: 0
+    olcek: 1
+  - kiyafetAdi: Ust_KorseTop
+    kaydirX: 0
+    kaydirY: 0.6
+    olcek: 1
+  - kiyafetAdi: Ust_Blazer
+    kaydirX: 0
+    kaydirY: 0.8
+    olcek: 0.98
+  - kiyafetAdi: Ust_Biker
+    kaydirX: 0
+    kaydirY: 1
+    olcek: 1
+  - kiyafetAdi: Ust_KorseElbise
+    kaydirX: 0
+    kaydirY: 1
+    olcek: 1
+  - kiyafetAdi: Gemini_Generated_Image (1)-Photoroom_0
+    kaydirX: 0
+    kaydirY: -11
+    olcek: 0.64
+  - kiyafetAdi: Gemini_Generated_Image (1)-Photoroom_2
+    kaydirX: -0.2
+    kaydirY: -25
+    olcek: 0.86
+  - kiyafetAdi: Gemini_Generated_Image (1)-Photoroom_7
+    kaydirX: 0
+    kaydirY: -4
+    olcek: 0.67
+  - kiyafetAdi: Alt_Sort
+    kaydirX: 0
+    kaydirY: 0
+    olcek: 1
+  - kiyafetAdi: Alt_Tayt
+    kaydirX: 0
+    kaydirY: -1
+    olcek: 1.01
+  - kiyafetAdi: Gemini_Generated_Image (1)-Photoroom_3
+    kaydirX: 0
+    kaydirY: -31
+    olcek: 0.98
+  - kiyafetAdi: Alt_PliseEtek
+    kaydirX: 0
+    kaydirY: 0
+    olcek: 1
+  - kiyafetAdi: Alt_KusakliSort
+    kaydirX: 0
+    kaydirY: -1
+    olcek: 1
+  - kiyafetAdi: Gemini_Generated_Image (1)-Photoroom_6
+    kaydirX: 0
+    kaydirY: -46
+    olcek: 1.27
+  - kiyafetAdi: Gemini_Generated_Image (1)-Photoroom_9
+    kaydirX: 0
+    kaydirY: -42
+    olcek: 1.2
+  - kiyafetAdi: Alt_KatliEtek
+    kaydirX: 0
+    kaydirY: 0
+    olcek: 1
+  - kiyafetAdi: Gemini_Generated_Image (1)-Photoroom_4
+    kaydirX: 16.5
+    kaydirY: -27
+    olcek: 1.395
+  - kiyafetAdi: Alt_GenisPaca
+    kaydirX: 0
+    kaydirY: 0
+    olcek: 1
+  - kiyafetAdi: Ayakkabi_Babet
+    kaydirX: 0
+    kaydirY: 0
+    olcek: 1.06
+  - kiyafetAdi: Ayakkabi_Sandalet
+    kaydirX: 0
+    kaydirY: 0
+    olcek: 1.06
+  - kiyafetAdi: Ayakkabi_SivriBabet
+    kaydirX: 0
+    kaydirY: 0
+    olcek: 1.06
+  - kiyafetAdi: Ayakkabi_KalinTaban
+    kaydirX: 0
+    kaydirY: 0
+    olcek: 1.04
+  - kiyafetAdi: Ayakkabi_Bot
+    kaydirX: 0
+    kaydirY: 0
+    olcek: 1.06
+  - kiyafetAdi: Ayakkabi_BagcikliBot
+    kaydirX: 0
+    kaydirY: 0
+    olcek: 1
+  - kiyafetAdi: Aksesuar_Kupe
+    kaydirX: 0
+    kaydirY: 0
+    olcek: 1
+  - kiyafetAdi: Aksesuar_Gerdanlik
+    kaydirX: 0
+    kaydirY: 0
+    olcek: 1
+  - kiyafetAdi: Aksesuar_KatliKolye
+    kaydirX: 0
+    kaydirY: 0
+    olcek: 1
+  - kiyafetAdi: Aksesuar_YildizKupe
+    kaydirX: 0
+    kaydirY: 0
+    olcek: 1
+  - kiyafetAdi: Aksesuar_Manset
+    kaydirX: 0
+    kaydirY: 0
+    olcek: 0.96
+  - kiyafetAdi: Aksesuar_Tac
+    kaydirX: 0
+    kaydirY: 0
+    olcek: 1

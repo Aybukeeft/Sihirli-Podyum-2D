@@ -1,0 +1,1313 @@
+fileFormatVersion: 2
+guid: ec389cef532b7a8439d7ba2e39d58a7b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 692146064167978896
+    second: "ma\u011Faza_0"
+  - first:
+      213: -5179799592458532425
+    second: "ma\u011Faza_1"
+  - first:
+      213: 334151954623940414
+    second: "ma\u011Faza_2"
+  - first:
+      213: 765680540733265355
+    second: "ma\u011Faza_3"
+  - first:
+      213: 6812845013308913363
+    second: "ma\u011Faza_4"
+  - first:
+      213: -2994010672391383583
+    second: "ma\u011Faza_5"
+  - first:
+      213: 9057493831773358986
+    second: "ma\u011Faza_6"
+  - first:
+      213: 4009241182036170930
+    second: "ma\u011Faza_7"
+  - first:
+      213: -2722651860275194069
+    second: "ma\u011Faza_8"
+  - first:
+      213: 7775280303034035688
+    second: "ma\u011Faza_9"
+  - first:
+      213: 7690859696117598589
+    second: "ma\u011Faza_10"
+  - first:
+      213: -3870212322532911018
+    second: "ma\u011Faza_11"
+  - first:
+      213: -5618334761259776392
+    second: "ma\u011Faza_12"
+  - first:
+      213: 2316386932404777061
+    second: "ma\u011Faza_13"
+  - first:
+      213: 2635750741727351132
+    second: "ma\u011Faza_14"
+  - first:
+      213: -7667295856420626208
+    second: "ma\u011Faza_15"
+  - first:
+      213: 1417605840909572666
+    second: "ma\u011Faza_16"
+  - first:
+      213: 9004159160820448657
+    second: "ma\u011Faza_17"
+  - first:
+      213: 5036201487371107121
+    second: "ma\u011Faza_18"
+  - first:
+      213: -2961484810176412145
+    second: "ma\u011Faza_19"
+  - first:
+      213: 1398266422317457106
+    second: "ma\u011Faza_20"
+  - first:
+      213: 4597302758192616661
+    second: "ma\u011Faza_21"
+  - first:
+      213: 1264881032065886590
+    second: "ma\u011Faza_22"
+  - first:
+      213: -2293939808784401246
+    second: "ma\u011Faza_23"
+  - first:
+      213: -2195397826207365035
+    second: "ma\u011Faza_24"
+  - first:
+      213: -1239499059653970748
+    second: "ma\u011Faza_25"
+  - first:
+      213: -8825880205268992777
+    second: "ma\u011Faza_26"
+  - first:
+      213: 438761037041604652
+    second: "ma\u011Faza_27"
+  - first:
+      213: -1264492535170243847
+    second: "ma\u011Faza_28"
+  - first:
+      213: -6204605199694938769
+    second: "ma\u011Faza_29"
+  - first:
+      213: 3088356637985194089
+    second: "ma\u011Faza_30"
+  - first:
+      213: -3356735781097089107
+    second: "ma\u011Faza_31"
+  - first:
+      213: -373505978828719113
+    second: "ma\u011Faza_32"
+  - first:
+      213: 8670548502624582358
+    second: "ma\u011Faza_33"
+  - first:
+      213: 3026728659426839626
+    second: "ma\u011Faza_34"
+  - first:
+      213: 7562581633276451992
+    second: "ma\u011Faza_35"
+  - first:
+      213: -1580657305128825754
+    second: "ma\u011Faza_36"
+  - first:
+      213: -4364430914845095531
+    second: "ma\u011Faza_37"
+  - first:
+      213: -7911966955352699593
+    second: "ma\u011Faza_38"
+  - first:
+      213: 6924144824214585289
+    second: "ma\u011Faza_39"
+  - first:
+      213: -4691244332579730320
+    second: "ma\u011Faza_40"
+  - first:
+      213: -108270208191235189
+    second: "ma\u011Faza_41"
+  - first:
+      213: 805330683435912001
+    second: "ma\u011Faza_42"
+  - first:
+      213: -7322090989062682598
+    second: "ma\u011Faza_43"
+  - first:
+      213: 6496378161701287367
+    second: "ma\u011Faza_44"
+  - first:
+      213: 8035143793425629101
+    second: "ma\u011Faza_45"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "ma\u011Faza_0"
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 0
+        width: 2874
+        height: 1206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 097ca6f9d2ffa9900800000000000000
+      internalID: 692146064167978896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_1"
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 72
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b9cbc3e6b7ad18b0800000000000000
+      internalID: -5179799592458532425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_2"
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 68
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e37cc5cae6523a400800000000000000
+      internalID: 334151954623940414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_3"
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 66
+        width: 28
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc5d5d1256e30aa00800000000000000
+      internalID: 765680540733265355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_4"
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 72
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d6b11091761c8e50800000000000000
+      internalID: 6812845013308913363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_5"
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 70
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e5126a08232376d0800000000000000
+      internalID: -2994010672391383583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_6"
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 65
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8b842eb6aea2bd70800000000000000
+      internalID: 9057493831773358986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_7"
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 71
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b8122afc9fa3a730800000000000000
+      internalID: 4009241182036170930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_8"
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 70
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b279d3dee82373ad0800000000000000
+      internalID: -2722651860275194069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_9"
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 73
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ed6f6b8d3857eb60800000000000000
+      internalID: 7775280303034035688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_10"
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 66
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d79457c452c6bba60800000000000000
+      internalID: 7690859696117598589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_11"
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 72
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 658161ed56e3a4ac0800000000000000
+      internalID: -3870212322532911018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_12"
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 65
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 876c1e54d4aa702b0800000000000000
+      internalID: -5618334761259776392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_13"
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 72
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 560f75c64a5752020800000000000000
+      internalID: 2316386932404777061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_14"
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c519125b551149420800000000000000
+      internalID: 2635750741727351132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_15"
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 0
+        width: 11
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e0693aaa0b489590800000000000000
+      internalID: -7667295856420626208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_16"
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 64
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3a1fe260095ca310800000000000000
+      internalID: 1417605840909572666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_17"
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 58
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19d38c9fc0335fc70800000000000000
+      internalID: 9004159160820448657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_18"
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 64
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13b7c00e19e24e540800000000000000
+      internalID: 5036201487371107121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_19"
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 0
+        width: 10
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0648b97141b6e6d0800000000000000
+      internalID: -2961484810176412145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_20"
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 72
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2de969b17e3a76310800000000000000
+      internalID: 1398266422317457106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_21"
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 64
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d49ef24086eccf30800000000000000
+      internalID: 4597302758192616661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_22"
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 71
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e79aa67d892cd8110800000000000000
+      internalID: 1264881032065886590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_23"
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 72
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ac3741d5e94a20e0800000000000000
+      internalID: -2293939808784401246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_24"
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 73
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 558ce3c0f416881e0800000000000000
+      internalID: -2195397826207365035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_25"
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 73
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c4f4e12c2a6ccee0800000000000000
+      internalID: -1239499059653970748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_26"
+      rect:
+        serializedVersion: 2
+        x: 1371
+        y: 70
+        width: 31
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc3acef6bc248580800000000000000
+      internalID: -8825880205268992777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_27"
+      rect:
+        serializedVersion: 2
+        x: 1403
+        y: 73
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c28952aa6dac61600800000000000000
+      internalID: 438761037041604652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_28"
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 66
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f26b042dbe937ee0800000000000000
+      internalID: -1264492535170243847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_29"
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 65
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6d34acb170d4e9a0800000000000000
+      internalID: -6204605199694938769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_30"
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 72
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 960c3dadffb0cda20800000000000000
+      internalID: 3088356637985194089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_31"
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 73
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da75dd2879a7a61d0800000000000000
+      internalID: -3356735781097089107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_32"
+      rect:
+        serializedVersion: 2
+        x: 1498
+        y: 66
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fbfd6a8a4a01daf0800000000000000
+      internalID: -373505978828719113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_33"
+      rect:
+        serializedVersion: 2
+        x: 1502
+        y: 70
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dabbb2bce9f35870800000000000000
+      internalID: 8670548502624582358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_34"
+      rect:
+        serializedVersion: 2
+        x: 1508
+        y: 65
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c81a0fda9110a20800000000000000
+      internalID: 3026728659426839626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_35"
+      rect:
+        serializedVersion: 2
+        x: 1515
+        y: 73
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89c165c5defa3f860800000000000000
+      internalID: 7562581633276451992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_36"
+      rect:
+        serializedVersion: 2
+        x: 1576
+        y: 73
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66c8b204e80601ae0800000000000000
+      internalID: -1580657305128825754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_37"
+      rect:
+        serializedVersion: 2
+        x: 1763
+        y: 72
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 599cce9e43d6e63c0800000000000000
+      internalID: -4364430914845095531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_38"
+      rect:
+        serializedVersion: 2
+        x: 1828
+        y: 71
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73dc29739fb033290800000000000000
+      internalID: -7911966955352699593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_39"
+      rect:
+        serializedVersion: 2
+        x: 1830
+        y: 65
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cf7bac2801871060800000000000000
+      internalID: 6924144824214585289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_40"
+      rect:
+        serializedVersion: 2
+        x: 2546
+        y: 73
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07c4502822a55eeb0800000000000000
+      internalID: -4691244332579730320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_41"
+      rect:
+        serializedVersion: 2
+        x: 2664
+        y: 73
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8bf00db1d85f7ef0800000000000000
+      internalID: -108270208191235189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_42"
+      rect:
+        serializedVersion: 2
+        x: 2676
+        y: 73
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14b8be06dfb1d2b00800000000000000
+      internalID: 805330683435912001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_43"
+      rect:
+        serializedVersion: 2
+        x: 2690
+        y: 72
+        width: 21
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1884df1a05b26a90800000000000000
+      internalID: -7322090989062682598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_44"
+      rect:
+        serializedVersion: 2
+        x: 2712
+        y: 70
+        width: 23
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c57fcec485c72a50800000000000000
+      internalID: 6496378161701287367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "ma\u011Faza_45"
+      rect:
+        serializedVersion: 2
+        x: 2740
+        y: 75
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dafb15645b0928f60800000000000000
+      internalID: 8035143793425629101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "ma\u011Faza_0": 692146064167978896
+      "ma\u011Faza_1": -5179799592458532425
+      "ma\u011Faza_10": 7690859696117598589
+      "ma\u011Faza_11": -3870212322532911018
+      "ma\u011Faza_12": -5618334761259776392
+      "ma\u011Faza_13": 2316386932404777061
+      "ma\u011Faza_14": 2635750741727351132
+      "ma\u011Faza_15": -7667295856420626208
+      "ma\u011Faza_16": 1417605840909572666
+      "ma\u011Faza_17": 9004159160820448657
+      "ma\u011Faza_18": 5036201487371107121
+      "ma\u011Faza_19": -2961484810176412145
+      "ma\u011Faza_2": 334151954623940414
+      "ma\u011Faza_20": 1398266422317457106
+      "ma\u011Faza_21": 4597302758192616661
+      "ma\u011Faza_22": 1264881032065886590
+      "ma\u011Faza_23": -2293939808784401246
+      "ma\u011Faza_24": -2195397826207365035
+      "ma\u011Faza_25": -1239499059653970748
+      "ma\u011Faza_26": -8825880205268992777
+      "ma\u011Faza_27": 438761037041604652
+      "ma\u011Faza_28": -1264492535170243847
+      "ma\u011Faza_29": -6204605199694938769
+      "ma\u011Faza_3": 765680540733265355
+      "ma\u011Faza_30": 3088356637985194089
+      "ma\u011Faza_31": -3356735781097089107
+      "ma\u011Faza_32": -373505978828719113
+      "ma\u011Faza_33": 8670548502624582358
+      "ma\u011Faza_34": 3026728659426839626
+      "ma\u011Faza_35": 7562581633276451992
+      "ma\u011Faza_36": -1580657305128825754
+      "ma\u011Faza_37": -4364430914845095531
+      "ma\u011Faza_38": -7911966955352699593
+      "ma\u011Faza_39": 6924144824214585289
+      "ma\u011Faza_4": 6812845013308913363
+      "ma\u011Faza_40": -4691244332579730320
+      "ma\u011Faza_41": -108270208191235189
+      "ma\u011Faza_42": 805330683435912001
+      "ma\u011Faza_43": -7322090989062682598
+      "ma\u011Faza_44": 6496378161701287367
+      "ma\u011Faza_45": 8035143793425629101
+      "ma\u011Faza_5": -2994010672391383583
+      "ma\u011Faza_6": 9057493831773358986
+      "ma\u011Faza_7": 4009241182036170930
+      "ma\u011Faza_8": -2722651860275194069
+      "ma\u011Faza_9": 7775280303034035688
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

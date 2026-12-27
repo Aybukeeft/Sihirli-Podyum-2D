@@ -1,0 +1,377 @@
+fileFormatVersion: 2
+guid: df4bde3094501a447ad9deb9a54fa488
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3209712535587663454
+    second: "k\u0131yafet2_0"
+  - first:
+      213: 704303930871655580
+    second: "k\u0131yafet2_1"
+  - first:
+      213: 3709169948434491008
+    second: "k\u0131yafet2_2"
+  - first:
+      213: -5536106753181503800
+    second: "k\u0131yafet2_3"
+  - first:
+      213: -8381324996287689165
+    second: "k\u0131yafet2_4"
+  - first:
+      213: 8517137147291237885
+    second: "k\u0131yafet2_5"
+  - first:
+      213: 901133382201111360
+    second: "k\u0131yafet2_6"
+  - first:
+      213: 7054769356286095722
+    second: "k\u0131yafet2_7"
+  - first:
+      213: -7923105296296715312
+    second: "k\u0131yafet2_8"
+  - first:
+      213: -8437039983606292041
+    second: "k\u0131yafet2_9"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "k\u0131yafet2_0"
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 739
+        width: 391
+        height: 462
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5e22da9b803b8c20800000000000000
+      internalID: 3209712535587663454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "k\u0131yafet2_1"
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 740
+        width: 391
+        height: 459
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9c248d81b036c900800000000000000
+      internalID: 704303930871655580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "k\u0131yafet2_2"
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 881
+        width: 242
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 086edf38a6e997330800000000000000
+      internalID: 3709169948434491008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "k\u0131yafet2_3"
+      rect:
+        serializedVersion: 2
+        x: 1533
+        y: 777
+        width: 260
+        height: 409
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cea9f15d3ccb23b0800000000000000
+      internalID: -5536106753181503800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "k\u0131yafet2_4"
+      rect:
+        serializedVersion: 2
+        x: 1913
+        y: 716
+        width: 487
+        height: 634
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e8b21725d8fab80800000000000000
+      internalID: -8381324996287689165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "k\u0131yafet2_5"
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 92
+        width: 443
+        height: 546
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfdf3971c13f23670800000000000000
+      internalID: 8517137147291237885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "k\u0131yafet2_6"
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 127
+        width: 380
+        height: 454
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 043f7556908718c00800000000000000
+      internalID: 901133382201111360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "k\u0131yafet2_7"
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 95
+        width: 426
+        height: 526
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a617ebd0a5397e160800000000000000
+      internalID: 7054769356286095722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "k\u0131yafet2_8"
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 91
+        width: 422
+        height: 495
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dbd73026b97b0290800000000000000
+      internalID: -7923105296296715312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "k\u0131yafet2_9"
+      rect:
+        serializedVersion: 2
+        x: 2006
+        y: 279
+        width: 240
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b1216516dc99ea80800000000000000
+      internalID: -8437039983606292041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "k\u0131yafet2_0": 3209712535587663454
+      "k\u0131yafet2_1": 704303930871655580
+      "k\u0131yafet2_2": 3709169948434491008
+      "k\u0131yafet2_3": -5536106753181503800
+      "k\u0131yafet2_4": -8381324996287689165
+      "k\u0131yafet2_5": 8517137147291237885
+      "k\u0131yafet2_6": 901133382201111360
+      "k\u0131yafet2_7": 7054769356286095722
+      "k\u0131yafet2_8": -7923105296296715312
+      "k\u0131yafet2_9": -8437039983606292041
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

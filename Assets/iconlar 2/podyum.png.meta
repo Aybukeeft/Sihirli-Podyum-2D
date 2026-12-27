@@ -1,0 +1,1599 @@
+fileFormatVersion: 2
+guid: 08faa4d922de1744b9b7c568d02dee3a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8900126841809851210
+    second: podyum_0
+  - first:
+      213: 5890986040108769982
+    second: podyum_1
+  - first:
+      213: -8957935706043400365
+    second: podyum_2
+  - first:
+      213: 5679338262638599311
+    second: podyum_3
+  - first:
+      213: -2868459112810866795
+    second: podyum_4
+  - first:
+      213: 6118520156472427824
+    second: podyum_5
+  - first:
+      213: 897348686945640121
+    second: podyum_6
+  - first:
+      213: 6693151026195832338
+    second: podyum_7
+  - first:
+      213: -6649525257216869964
+    second: podyum_8
+  - first:
+      213: -2888463338983119416
+    second: podyum_9
+  - first:
+      213: -4954729346576959221
+    second: podyum_10
+  - first:
+      213: 7936570809257706369
+    second: podyum_11
+  - first:
+      213: -9145106675911613819
+    second: podyum_12
+  - first:
+      213: -7540103195814770763
+    second: podyum_13
+  - first:
+      213: 7612826398270820279
+    second: podyum_14
+  - first:
+      213: 8943768861338938722
+    second: podyum_15
+  - first:
+      213: 3218601868669913534
+    second: podyum_16
+  - first:
+      213: 8001354127135902633
+    second: podyum_17
+  - first:
+      213: -7686058927761546214
+    second: podyum_18
+  - first:
+      213: -5599208971313989989
+    second: podyum_19
+  - first:
+      213: -3098658876514075230
+    second: podyum_20
+  - first:
+      213: -4273561588847170300
+    second: podyum_21
+  - first:
+      213: 3558058675295048862
+    second: podyum_22
+  - first:
+      213: 6480232117685243385
+    second: podyum_23
+  - first:
+      213: 4501188939566466857
+    second: podyum_24
+  - first:
+      213: -2555303329743903510
+    second: podyum_25
+  - first:
+      213: 2022825709886158243
+    second: podyum_26
+  - first:
+      213: -4139595186553518721
+    second: podyum_27
+  - first:
+      213: -7671270467497919741
+    second: podyum_28
+  - first:
+      213: -5696262290662688789
+    second: podyum_29
+  - first:
+      213: -8420313966794825479
+    second: podyum_30
+  - first:
+      213: -6860968738353113158
+    second: podyum_31
+  - first:
+      213: -4101496799058361061
+    second: podyum_32
+  - first:
+      213: -2458344468957465463
+    second: podyum_33
+  - first:
+      213: 6838808541761555372
+    second: podyum_34
+  - first:
+      213: 5858966867444311157
+    second: podyum_35
+  - first:
+      213: 4410626238098153929
+    second: podyum_36
+  - first:
+      213: 4040358743787463904
+    second: podyum_37
+  - first:
+      213: -3499799937597957806
+    second: podyum_38
+  - first:
+      213: 4514784992746234270
+    second: podyum_39
+  - first:
+      213: 8641534078254858286
+    second: podyum_40
+  - first:
+      213: -7912938090232655095
+    second: podyum_41
+  - first:
+      213: 1782727326918509916
+    second: podyum_42
+  - first:
+      213: -4322751693498031153
+    second: podyum_43
+  - first:
+      213: -5176494619639219050
+    second: podyum_44
+  - first:
+      213: 5395263601507657397
+    second: podyum_45
+  - first:
+      213: -1766142247508900126
+    second: podyum_46
+  - first:
+      213: -7775294891877468460
+    second: podyum_47
+  - first:
+      213: 1754441470464597094
+    second: podyum_48
+  - first:
+      213: 2479817541669150003
+    second: podyum_49
+  - first:
+      213: 6631830125087835684
+    second: podyum_50
+  - first:
+      213: -2042436324140536555
+    second: podyum_51
+  - first:
+      213: -3002677159973736794
+    second: podyum_52
+  - first:
+      213: 6178022102245292568
+    second: podyum_53
+  - first:
+      213: 4748728615790044924
+    second: podyum_54
+  - first:
+      213: 103903773955192551
+    second: podyum_55
+  - first:
+      213: -9111404233894965842
+    second: podyum_56
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: podyum_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2975
+        height: 1216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bc2102dac56c7480800000000000000
+      internalID: -8900126841809851210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_1
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 1200
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb2e779779cf0c150800000000000000
+      internalID: 5890986040108769982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_2
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 1199
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35fbe70cfe40fa380800000000000000
+      internalID: -8957935706043400365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_3
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 1202
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8c9bd73f0011de40800000000000000
+      internalID: 5679338262638599311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_4
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 1200
+        width: 31
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5971d2872af2138d0800000000000000
+      internalID: -2868459112810866795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_5
+      rect:
+        serializedVersion: 2
+        x: 1234
+        y: 1200
+        width: 32
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0354b9d3aa959e450800000000000000
+      internalID: 6118520156472427824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_6
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 1200
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bede0d50e5047c00800000000000000
+      internalID: 897348686945640121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_7
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 1200
+        width: 29
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21e91708569d2ec50800000000000000
+      internalID: 6693151026195832338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_8
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 1209
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b9b99e520428b3a0800000000000000
+      internalID: -6649525257216869964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_9
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 1201
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c52c2d95ed1ae7d0800000000000000
+      internalID: -2888463338983119416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_10
+      rect:
+        serializedVersion: 2
+        x: 1447
+        y: 1200
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b09b31b19e34d3bb0800000000000000
+      internalID: -4954729346576959221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_11
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 1205
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1834a8ce91d542e60800000000000000
+      internalID: 7936570809257706369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_12
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 1200
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5822c3d5eed061180800000000000000
+      internalID: -9145106675911613819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_13
+      rect:
+        serializedVersion: 2
+        x: 1508
+        y: 1200
+        width: 27
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b74ca3b71c2c5790800000000000000
+      internalID: -7540103195814770763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_14
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 1200
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bf06a5564136a960800000000000000
+      internalID: 7612826398270820279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_15
+      rect:
+        serializedVersion: 2
+        x: 1546
+        y: 1200
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26dae4da466ae1c70800000000000000
+      internalID: 8943768861338938722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_16
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 1202
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb98a7fb855caac20800000000000000
+      internalID: 3218601868669913534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_17
+      rect:
+        serializedVersion: 2
+        x: 2214
+        y: 1201
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ab8a068f258a0f60800000000000000
+      internalID: 8001354127135902633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_18
+      rect:
+        serializedVersion: 2
+        x: 2656
+        y: 1202
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a14ad00b022a55590800000000000000
+      internalID: -7686058927761546214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_19
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 1201
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9636a14b1d9b42b0800000000000000
+      internalID: -5599208971313989989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_20
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 1201
+        width: 14
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ad74415b2a5ff4d0800000000000000
+      internalID: -3098658876514075230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_21
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 1201
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40da203906241b4c0800000000000000
+      internalID: -4273561588847170300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_22
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 1200
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9455f68383c06130800000000000000
+      internalID: 3558058675295048862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_23
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 1200
+        width: 25
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fdc4bcf6c86ee950800000000000000
+      internalID: 6480232117685243385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_24
+      rect:
+        serializedVersion: 2
+        x: 1361
+        y: 1200
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 927c6c10e7f677e30800000000000000
+      internalID: 4501188939566466857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_25
+      rect:
+        serializedVersion: 2
+        x: 1395
+        y: 1200
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae4ed31092db98cd0800000000000000
+      internalID: -2555303329743903510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_26
+      rect:
+        serializedVersion: 2
+        x: 1406
+        y: 1200
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a5ba480445821c10800000000000000
+      internalID: 2022825709886158243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_27
+      rect:
+        serializedVersion: 2
+        x: 2643
+        y: 72
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f758f8f3c143d86c0800000000000000
+      internalID: -4139595186553518721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_28
+      rect:
+        serializedVersion: 2
+        x: 2655
+        y: 62
+        width: 100
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30b77d8672c2a8590800000000000000
+      internalID: -7671270467497919741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_29
+      rect:
+        serializedVersion: 2
+        x: 2768
+        y: 81
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be7f89170afc2f0b0800000000000000
+      internalID: -5696262290662688789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_30
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 73
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f02fe75f09052b80800000000000000
+      internalID: -8420313966794825479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_31
+      rect:
+        serializedVersion: 2
+        x: 2396
+        y: 65
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab7176f8841f8c0a0800000000000000
+      internalID: -6860968738353113158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_32
+      rect:
+        serializedVersion: 2
+        x: 2476
+        y: 72
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1589b4546e8417c0800000000000000
+      internalID: -4101496799058361061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_33
+      rect:
+        serializedVersion: 2
+        x: 2508
+        y: 70
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9847e38fab432edd0800000000000000
+      internalID: -2458344468957465463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_34
+      rect:
+        serializedVersion: 2
+        x: 2524
+        y: 68
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cabca9a922458ee50800000000000000
+      internalID: 6838808541761555372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_35
+      rect:
+        serializedVersion: 2
+        x: 2540
+        y: 65
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5742dc4e25b3f4150800000000000000
+      internalID: 5858966867444311157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_36
+      rect:
+        serializedVersion: 2
+        x: 2546
+        y: 71
+        width: 26
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c1abdee131b53d30800000000000000
+      internalID: 4410626238098153929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_37
+      rect:
+        serializedVersion: 2
+        x: 2592
+        y: 71
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e46898eedc321830800000000000000
+      internalID: 4040358743787463904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_38
+      rect:
+        serializedVersion: 2
+        x: 2602
+        y: 72
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2591a8edf763e6fc0800000000000000
+      internalID: -3499799937597957806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_39
+      rect:
+        serializedVersion: 2
+        x: 2634
+        y: 73
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9167e1d70db7ae30800000000000000
+      internalID: 4514784992746234270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_40
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 40
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2040d89575ece770800000000000000
+      internalID: 8641534078254858286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_41
+      rect:
+        serializedVersion: 2
+        x: 2626
+        y: 33
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90356024bb89f2290800000000000000
+      internalID: -7912938090232655095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_42
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 31
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c550c5cfe058db810800000000000000
+      internalID: 1782727326918509916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_43
+      rect:
+        serializedVersion: 2
+        x: 2582
+        y: 26
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc3e4d8dc308204c0800000000000000
+      internalID: -4322751693498031153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_44
+      rect:
+        serializedVersion: 2
+        x: 2608
+        y: 30
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69cfea6d1956928b0800000000000000
+      internalID: -5176494619639219050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_45
+      rect:
+        serializedVersion: 2
+        x: 2612
+        y: 19
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b6657509a3dfda40800000000000000
+      internalID: 5395263601507657397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_46
+      rect:
+        serializedVersion: 2
+        x: 2650
+        y: 26
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e60c6abbf66d77e0800000000000000
+      internalID: -1766142247508900126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_47
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 12
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d6fbb9bd7a981490800000000000000
+      internalID: -7775294891877468460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_48
+      rect:
+        serializedVersion: 2
+        x: 2526
+        y: 16
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66c9142d837095810800000000000000
+      internalID: 1754441470464597094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_49
+      rect:
+        serializedVersion: 2
+        x: 2588
+        y: 21
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33dd8fe5ae41a6220800000000000000
+      internalID: 2479817541669150003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_50
+      rect:
+        serializedVersion: 2
+        x: 2604
+        y: 13
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4264890ac5ef80c50800000000000000
+      internalID: 6631830125087835684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_51
+      rect:
+        serializedVersion: 2
+        x: 2620
+        y: 21
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51daf370cfec7a3e0800000000000000
+      internalID: -2042436324140536555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_52
+      rect:
+        serializedVersion: 2
+        x: 2662
+        y: 10
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ae269828095456d0800000000000000
+      internalID: -3002677159973736794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_53
+      rect:
+        serializedVersion: 2
+        x: 2730
+        y: 12
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81ab7d29e5ebcb550800000000000000
+      internalID: 6178022102245292568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_54
+      rect:
+        serializedVersion: 2
+        x: 2750
+        y: 5
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf6e5e6248fd6e140800000000000000
+      internalID: 4748728615790044924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_55
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 0
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e6fb619ee3217100800000000000000
+      internalID: 103903773955192551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: podyum_56
+      rect:
+        serializedVersion: 2
+        x: 2624
+        y: 0
+        width: 9
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ead43b1af1acd8180800000000000000
+      internalID: -9111404233894965842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      podyum_0: -8900126841809851210
+      podyum_1: 5890986040108769982
+      podyum_10: -4954729346576959221
+      podyum_11: 7936570809257706369
+      podyum_12: -9145106675911613819
+      podyum_13: -7540103195814770763
+      podyum_14: 7612826398270820279
+      podyum_15: 8943768861338938722
+      podyum_16: 3218601868669913534
+      podyum_17: 8001354127135902633
+      podyum_18: -7686058927761546214
+      podyum_19: -5599208971313989989
+      podyum_2: -8957935706043400365
+      podyum_20: -3098658876514075230
+      podyum_21: -4273561588847170300
+      podyum_22: 3558058675295048862
+      podyum_23: 6480232117685243385
+      podyum_24: 4501188939566466857
+      podyum_25: -2555303329743903510
+      podyum_26: 2022825709886158243
+      podyum_27: -4139595186553518721
+      podyum_28: -7671270467497919741
+      podyum_29: -5696262290662688789
+      podyum_3: 5679338262638599311
+      podyum_30: -8420313966794825479
+      podyum_31: -6860968738353113158
+      podyum_32: -4101496799058361061
+      podyum_33: -2458344468957465463
+      podyum_34: 6838808541761555372
+      podyum_35: 5858966867444311157
+      podyum_36: 4410626238098153929
+      podyum_37: 4040358743787463904
+      podyum_38: -3499799937597957806
+      podyum_39: 4514784992746234270
+      podyum_4: -2868459112810866795
+      podyum_40: 8641534078254858286
+      podyum_41: -7912938090232655095
+      podyum_42: 1782727326918509916
+      podyum_43: -4322751693498031153
+      podyum_44: -5176494619639219050
+      podyum_45: 5395263601507657397
+      podyum_46: -1766142247508900126
+      podyum_47: -7775294891877468460
+      podyum_48: 1754441470464597094
+      podyum_49: 2479817541669150003
+      podyum_5: 6118520156472427824
+      podyum_50: 6631830125087835684
+      podyum_51: -2042436324140536555
+      podyum_52: -3002677159973736794
+      podyum_53: 6178022102245292568
+      podyum_54: 4748728615790044924
+      podyum_55: 103903773955192551
+      podyum_56: -9111404233894965842
+      podyum_6: 897348686945640121
+      podyum_7: 6693151026195832338
+      podyum_8: -6649525257216869964
+      podyum_9: -2888463338983119416
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
