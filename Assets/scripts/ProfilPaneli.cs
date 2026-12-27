@@ -13,6 +13,7 @@ public class ProfilPaneli : MonoBehaviour
 
     private PencereGorunumu pencere;
     private PencereGorunumu yardim;
+    private PencereGorunumu cikis;
     private RectTransform icerik;
     private Sprite rozetSprite;
     private TextMeshProUGUI sesYazisi;
@@ -48,6 +49,7 @@ public class ProfilPaneli : MonoBehaviour
 
         transform.SetAsLastSibling();          // Her şeyin önünde görünsün
         yardim.kok.SetActive(false);
+        cikis.kok.SetActive(false);
         pencere.kok.SetActive(true);
         pencere.kok.transform.SetAsFirstSibling();
         Doldur();
@@ -57,6 +59,7 @@ public class ProfilPaneli : MonoBehaviour
     {
         if (pencere != null) pencere.kok.SetActive(false);
         if (yardim != null) yardim.kok.SetActive(false);
+        if (cikis != null) cikis.kok.SetActive(false);
     }
 
     private void Hazirla()
@@ -64,11 +67,55 @@ public class ProfilPaneli : MonoBehaviour
         if (hazir) return;
         hazir = true;
 
-        pencere = ArayuzYapici.PencereYap(transform, "ProfilPaneli", "PROFİL", new Vector2(1100f, 860f));
+        // Pencere "ÇIKIŞ" düğmesine yer açmak için biraz uzatıldı; içerik 60 birim yukarı kaydırıldı
+        pencere = ArayuzYapici.PencereYap(transform, "ProfilPaneli", "PROFİL", new Vector2(1100f, 980f));
         pencere.kapat.onClick.AddListener(Kapat);
-        icerik = ArayuzYapici.Kutu(pencere.pencere, "Icerik", Vector2.zero, new Vector2(1100f, 860f));
+        icerik = ArayuzYapici.Kutu(pencere.pencere, "Icerik", new Vector2(0f, 60f), new Vector2(1100f, 860f));
 
         yardim = OyunPencereleri.YardimYap(transform);
+        CikisOnayiniKur();
+    }
+
+    // "Oyundan çıkmak istiyor musun?" küçük onay penceresi (kapalı gelir)
+    private void CikisOnayiniKur()
+    {
+        cikis = ArayuzYapici.PencereYap(transform, "CikisOnayi", "ÇIKIŞ", new Vector2(820f, 460f));
+        cikis.kapat.onClick.AddListener(CikisOnayiniKapat);
+
+        TextMeshProUGUI soru = ArayuzYapici.Yazi(cikis.pencere, "Soru", "Oyundan çıkmak istiyor musun?", 40f, ArayuzYapici.Krem, new Vector2(0f, 50f), new Vector2(700f, 56f), TextAlignmentOptions.Center);
+        soru.fontStyle = FontStyles.Bold;
+        ArayuzYapici.Yazi(cikis.pencere, "Not", "İlerlemen kaydedilir.", 28f, ArayuzYapici.Krem, new Vector2(0f, -12f), new Vector2(700f, 36f), TextAlignmentOptions.Center);
+
+        Button hayir = ArayuzYapici.Buton(cikis.pencere, "Btn_Hayir", "HAYIR", false, new Vector2(-170f, -100f), new Vector2(300f, 76f), 34f);
+        hayir.onClick.AddListener(CikisOnayiniKapat);
+
+        Button evet = ArayuzYapici.Buton(cikis.pencere, "Btn_Evet", "EVET", true, new Vector2(170f, -100f), new Vector2(300f, 76f), 34f);
+        evet.onClick.AddListener(OyundanCik);
+
+        cikis.kok.SetActive(false);
+    }
+
+    private void CikisOnayiniAc()
+    {
+        cikis.kok.SetActive(true);
+        cikis.kok.transform.SetAsLastSibling();
+    }
+
+    private void CikisOnayiniKapat()
+    {
+        cikis.kok.SetActive(false);
+    }
+
+    private void OyundanCik()
+    {
+        // İlerleme çıkarken VeriYoneticisi tarafından da kaydedilir; yine de önce kaydet
+        if (VeriYoneticisi.Instance != null) VeriYoneticisi.Instance.Kaydet();
+
+#if UNITY_EDITOR
+        UnityEditor.EditorApplication.isPlaying = false;
+#else
+        Application.Quit();
+#endif
     }
 
     // Pencere her açıldığında bilgiler yeniden yazılır
@@ -174,6 +221,9 @@ public class ProfilPaneli : MonoBehaviour
 
         Button yardimDugmesi = ArayuzYapici.Buton(icerik, "Btn_Yardim", "NASIL OYNANIR?", false, new Vector2(190f, -315f), new Vector2(440f, 76f), 32f);
         yardimDugmesi.onClick.AddListener(YardimiAc);
+
+        Button cikisDugmesi = ArayuzYapici.Buton(icerik, "Btn_Cikis", "OYUNDAN ÇIK", true, new Vector2(0f, -420f), new Vector2(440f, 76f), 32f);
+        cikisDugmesi.onClick.AddListener(CikisOnayiniAc);
     }
 
     private void KartYap(string ad, string etiket, string deger, Vector2 konum)
